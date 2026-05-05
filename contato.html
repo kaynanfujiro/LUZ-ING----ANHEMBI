@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Entre em contato com a Luz Ingá para solicitar orçamentos, tirar dúvidas e saber mais sobre nossos produtos." />
+  <title>Contato — Luz Ingá</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       HEADER / NAVEGAÇÃO
+       ============================================= -->
+  <header>
+    <div class="header-inner">
+
+      <a href="index.html" class="logo">
+        <span class="logo-nome">Luz Ingá</span>
+        <span class="logo-tagline">Decoração &amp; Materiais Elétricos</span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="contato.html" class="ativo">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- =============================================
+       CABEÇALHO DA PÁGINA
+       ============================================= -->
+  <main>
+    <section class="page-header" aria-label="Cabeçalho de contato">
+      <div class="container">
+        <h1>Entre em Contato</h1>
+        <span class="linha-dourada" style="margin: 12px auto 16px;"></span>
+        <p>Solicite um orçamento, tire dúvidas ou venha nos visitar. Estamos prontos para atender você.</p>
+      </div>
+    </section>
+
+    <!-- =============================================
+         CONTEÚDO PRINCIPAL: INFO + FORMULÁRIO
+         ============================================= -->
+    <section class="secao-contato">
+      <div class="container">
+        <div class="layout-contato">
+
+          <!-- Coluna esquerda: informações de contato -->
+          <div class="info-contato" aria-label="Informações de contato">
+
+            <h2>Vamos conversar sobre seu projeto</h2>
+            <p>
+              Seja para reformar sua casa, montar um escritório ou desenvolver um projeto comercial, nossa equipe está pronta para te ajudar a encontrar as soluções de iluminação ideais.
+            </p>
+
+            <!-- Item: Endereço -->
+            <div class="item-contato">
+              <div class="item-contato-icone" aria-hidden="true">📍</div>
+              <div class="item-contato-texto">
+                <strong>Endereço</strong>
+                <span>Rua das Acácias, 142 — Centro<br />Ingá, Paraná — CEP 86700-000</span>
+              </div>
+            </div>
+
+            <!-- Item: Telefone -->
+            <div class="item-contato">
+              <div class="item-contato-icone" aria-hidden="true">📞</div>
+              <div class="item-contato-texto">
+                <strong>Telefone / WhatsApp</strong>
+                <span>(44) 3333-0000<br />(44) 99999-0000</span>
+              </div>
+            </div>
+
+            <!-- Item: E-mail -->
+            <div class="item-contato">
+              <div class="item-contato-icone" aria-hidden="true">✉️</div>
+              <div class="item-contato-texto">
+                <strong>E-mail</strong>
+                <span>contato@luzinga.com.br</span>
+              </div>
+            </div>
+
+            <!-- Item: Horário de funcionamento -->
+            <div class="item-contato">
+              <div class="item-contato-icone" aria-hidden="true">🕐</div>
+              <div class="item-contato-texto">
+                <strong>Horário de Atendimento</strong>
+                <span>
+                  Segunda a Sexta: 08h às 18h<br />
+                  Sábado: 08h às 13h<br />
+                  Domingo e Feriados: Fechado
+                </span>
+              </div>
+            </div>
+
+          </div><!-- /info-contato -->
+
+          <!-- Coluna direita: formulário de contato e newsletter -->
+          <div class="card-formulario">
+            <h3>Solicite um Orçamento</h3>
+
+            <!--
+              FORMULÁRIO PRINCIPAL DE CONTATO
+              Tags utilizadas: form, fieldset, legend, label, input, textarea, button
+              Nota: sem JavaScript, o action pode ser configurado para um backend ou serviço de formulário externo
+            -->
+            <form
+              action="#"
+              method="POST"
+              name="contato-luzinga"
+              aria-label="Formulário de contato e orçamento"
+            >
+
+              <!-- Linha dupla: Nome e Telefone -->
+              <div class="linha-dupla">
+
+                <div class="campo-grupo">
+                  <label for="nome">Nome completo *</label>
+                  <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Seu nome"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+
+                <div class="campo-grupo">
+                  <label for="telefone">Telefone / WhatsApp</label>
+                  <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    placeholder="(44) 99999-0000"
+                    autocomplete="tel"
+                  />
+                </div>
+
+              </div><!-- /linha-dupla -->
+
+              <!-- E-mail -->
+              <div class="campo-grupo">
+                <label for="email">E-mail *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="seu@email.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+
+              <!-- Assunto / Tipo de interesse -->
+              <div class="campo-grupo">
+                <label for="assunto">Assunto</label>
+                <select id="assunto" name="assunto">
+                  <option value="">— Selecione um assunto —</option>
+                  <option value="orcamento">Solicitar orçamento</option>
+                  <option value="luminárias">Dúvida sobre luminárias</option>
+                  <option value="material">Dúvida sobre materiais elétricos</option>
+                  <option value="projeto">Projeto de iluminação</option>
+                  <option value="outro">Outro assunto</option>
+                </select>
+              </div>
+
+              <!-- Mensagem -->
+              <div class="campo-grupo">
+                <label for="mensagem">Mensagem *</label>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  placeholder="Descreva sua necessidade, o ambiente a ser iluminado, metragem ou qualquer detalhe que nos ajude a preparar o melhor orçamento para você..."
+                  required
+                ></textarea>
+              </div>
+
+              <!-- Botão de envio -->
+              <button type="submit" class="btn-enviar">
+                Enviar Mensagem ✉️
+              </button>
+
+            </form><!-- /formulário principal -->
+
+            <!-- Linha divisória decorativa -->
+            <hr class="divisor-form" />
+
+            <!-- =============================================
+                 SEÇÃO: CADASTRO DE E-MAIL PARA PROMOÇÕES
+                 ============================================= -->
+            <div class="secao-newsletter">
+              <h4>Receba Nossas Promoções</h4>
+              <p>Cadastre seu e-mail e fique por dentro das novidades, descontos e lançamentos da Luz Ingá.</p>
+
+              <form
+                action="#"
+                method="POST"
+                name="newsletter-luzinga"
+                aria-label="Cadastro de newsletter"
+              >
+                <div class="newsletter-linha">
+                  <input
+                    type="email"
+                    id="email-newsletter"
+                    name="email-newsletter"
+                    placeholder="seu@email.com"
+                    required
+                    autocomplete="email"
+                  />
+                  <button type="submit" class="btn-newsletter">Cadastrar</button>
+                </div>
+              </form>
+
+            </div><!-- /secao-newsletter -->
+
+          </div><!-- /card-formulario -->
+
+        </div><!-- /layout-contato -->
+      </div><!-- /container -->
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer>
+    <div class="container">
+
+      <div class="footer-grid">
+        <div class="footer-marca">
+          <span class="logo-nome">Luz Ingá</span>
+          <p>Sua referência em decoração e materiais elétricos em Ingá e região. Iluminamos ambientes com qualidade e estilo desde 2005.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="contato.html">Orçamento</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <p>
+            📍 Rua das Acácias, 142<br />
+            Ingá — PR, 86700-000<br /><br />
+            📞 (44) 3333-0000<br />
+            ✉️ contato@luzinga.com.br<br /><br />
+            🕐 Seg–Sex: 08h às 18h<br />
+            Sáb: 08h às 13h
+          </p>
+        </div>
+      </div>
+
+      <hr class="footer-linha" />
+
+      <div class="footer-rodape">
+        <p>© 2025 Luz Ingá — Decoração &amp; Materiais Elétricos. Todos os direitos reservados.</p>
+        <p>Desenvolvido com ♥ em Ingá, PR</p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
